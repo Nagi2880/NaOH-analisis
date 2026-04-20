@@ -1,0 +1,7 @@
+Desv. Est,"0,01739367201",
+Media MNaOH (mol/L)=,"0,3924616488",
+N,29,
+t,"2,04",
+MM.bif (g/mol)=,"204,22",
+Intervalo de confianza,"0,006589044564",
+MOLARIDAD,"0,392+-0,007",
